@@ -73,7 +73,7 @@ const RoutingControl = ({ clients }: { clients: NewClient[] }) => {
         missingRouteTolerance: 1
       },
       router: L.Routing.osrmv1({
-         serviceUrl: 'https://router.project-osrm.org/route/v1',
+         serviceUrl: '/osrm/route/v1',
          profile: 'foot'
       })
     }).addTo(map);

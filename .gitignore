@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.expo
+error.log
+error_utf8.log
+logs.txt
+osrm-data
+*.mp3
+checkpoint.json
+checkpoint_sunat.json
+output_sunat_*.txt
+extractor.py
+temp_hash.js
+fix_passwords.js

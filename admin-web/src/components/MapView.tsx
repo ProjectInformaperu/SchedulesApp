@@ -27,7 +27,7 @@ async function fetchOsrmRoute(waypoints: { lat: number; lng: number }[]): Promis
   if (waypoints.length < 2) return [];
   try {
     const coords = waypoints.map(w => `${w.lng},${w.lat}`).join(';');
-    const res = await fetch(`https://router.project-osrm.org/route/v1/foot/${coords}?overview=full&geometries=geojson`);
+    const res = await fetch(`/osrm/route/v1/foot/${coords}?overview=full&geometries=geojson`);
     const json = await res.json();
     if (json.routes?.[0]) {
       return json.routes[0].geometry.coordinates.map(([lng, lat]: [number, number]) => ({ latitude: lat, longitude: lng }));

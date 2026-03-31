@@ -22,5 +22,12 @@
     "strictBindCallApply": false,
     "noFallthroughCasesInSwitch": false
   },
-  "exclude": ["node_modules", "dist", "admin-web", "mobile", "database", "logs.txt"]
+  "exclude": [
+    "node_modules",
+    "dist",
+    "admin-web",
+    "mobile",
+    "database",
+    "logs.txt"
+  ]
 }

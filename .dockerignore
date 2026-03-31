@@ -1,0 +1,14 @@
+node_modules
+dist
+admin-web
+mobile
+osrm-data
+.expo
+.git
+*.log
+*.txt
+*.pdf
+*.mp3
+*.py
+database
+test
